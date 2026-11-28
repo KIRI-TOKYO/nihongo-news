@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "articles": [
   {
    "id": "alc-20260323",
@@ -927,6 +927,17 @@
    "title": "令和9～11年度日本語指導初期支援等業務委託の受託業者の決定について",
    "url": "https://www.city.kawasaki.jp/880/page/0000166570.html",
    "summary": "川崎市教育委員会が、外国につながる子どもへの日本語指導初期支援等業務の令和9〜11年度の委託先を公募型プロポーザルで決めたと発表した。12月以降に契約を結ぶ予定。"
+  },
+  {
+   "id": "dxmagazine-20261127",
+   "date": "2026-11-27",
+   "added": "2026-11-29",
+   "theme": "school",
+   "kind": "ニュース",
+   "source": "DXマガジン",
+   "title": "日本語指導の悩みをデジタルで解決へ！ 教員の約8割がICT教材による個別指導を評価、教育現場にどんな変化が？",
+   "url": "https://dxmagazine.jp/news/ytoda2651-23/",
+   "summary": "日本語学習用のICT教材を導入した学校の教員31人へのアンケート結果が11月27日に発表された。約81％が習熟度の異なる児童生徒への個別指導に役立つと答え、約77％が指導負担の軽減にもつながると回答した。"
   }
  ],
  "source_policy": {
@@ -982,6 +993,7 @@
   "ict-enews.net": "ok",
   "isesaki-kokusai.jp": "ok",
   "www.kyoiku.metro.tokyo.lg.jp": "ng",
-  "www.pref.ibaraki.jp": "ok"
+  "www.pref.ibaraki.jp": "ok",
+  "dxmagazine.jp": "ok"
  }
 }
