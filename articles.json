@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "articles": [
   {
    "id": "alc-20260323",
@@ -938,6 +938,39 @@
    "title": "日本語指導の悩みをデジタルで解決へ！ 教員の約8割がICT教材による個別指導を評価、教育現場にどんな変化が？",
    "url": "https://dxmagazine.jp/news/ytoda2651-23/",
    "summary": "日本語学習用のICT教材を導入した学校の教員31人へのアンケート結果が11月27日に発表された。約81％が習熟度の異なる児童生徒への個別指導に役立つと答え、約77％が指導負担の軽減にもつながると回答した。"
+  },
+  {
+   "id": "kawaguchi-20261127",
+   "date": "2026-11-27",
+   "added": "2026-12-01",
+   "theme": "school",
+   "kind": "自治体",
+   "source": "川口市",
+   "title": "令和9年度川口市教育研究所における日本語指導支援員の募集",
+   "url": "https://www.city.kawaguchi.lg.jp/soshiki/04020/020/oshirase/53187.html",
+   "summary": "埼玉県川口市教育委員会が、外国籍の児童生徒に学校への適応と日本語指導を行う支援員を募集している。応募期間は2026年12月11日までで、面接は12月19日の予定。"
+  },
+  {
+   "id": "aichi-20261023b",
+   "date": "2026-10-23",
+   "added": "2026-12-01",
+   "theme": "community",
+   "kind": "講座",
+   "source": "愛知県",
+   "title": "地域における初期日本語教育モデル事業 「はじめての日本語教室（第2期）」（豊明市） の参加者を募集します！",
+   "url": "https://www.pref.aichi.jp/press-release/shokinihonngo202602-toyoake.html",
+   "summary": "日本語がほとんど分からない16歳以上を対象にした無料の教室が、豊明市で開かれる。2026年12月5日から2027年2月6日までの毎週土曜(全9回)で、申込はフォームから。"
+  },
+  {
+   "id": "phd-20261119",
+   "date": "2026-11-19",
+   "added": "2026-12-01",
+   "theme": "community",
+   "kind": "ボランティア募集",
+   "source": "PHD協会(JICA PARTNER)",
+   "title": "神戸市西区 日本語教室ボランティアを募集します！",
+   "url": "https://partner.jica.go.jp/Notification/Detail/562",
+   "summary": "神戸市西区で新しく始める生活日本語教室の、学習サポートや運営を手伝うボランティアを募集している。資格や経験は問わず、活動は2027年1月ごろから、募集は同年3月末まで。"
   }
  ],
  "source_policy": {
@@ -994,6 +1027,8 @@
   "isesaki-kokusai.jp": "ok",
   "www.kyoiku.metro.tokyo.lg.jp": "ng",
   "www.pref.ibaraki.jp": "ok",
-  "dxmagazine.jp": "ok"
+  "dxmagazine.jp": "ok",
+  "city.kawaguchi.lg.jp": "ok",
+  "www.city.kawaguchi.lg.jp": "ok"
  }
 }
