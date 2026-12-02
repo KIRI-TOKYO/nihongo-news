@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "articles": [
   {
    "id": "alc-20260323",
@@ -993,6 +993,28 @@
    "title": "外国ルーツの子どもの学びを考えるオンライン講座2026年冬「世界から見た日本の学校」",
    "url": "https://partner.jica.go.jp/Seminar/Detail/5088",
    "summary": "海外の学校文化や教育政策、外国にルーツをもつ人の事例から日本の学校を見直す全3回のオンライン講座。12月3日・10日・17日の各19時から開かれ、申込は12月17日21時まで。"
+  },
+  {
+   "id": "okayamacity-20261030",
+   "date": "2026-10-30",
+   "added": "2026-12-03",
+   "theme": "teacher",
+   "kind": "自治体",
+   "source": "岡山市",
+   "title": "岡山市日本語教室の日本語教師募集",
+   "url": "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000086/86233/20261030_2_teacher.pdf",
+   "summary": "岡山市と岡山市国際交流協議会が、福浜・万富公民館で開く外国人住民向け日本語教室の教師を2名募集しています。登録日本語教員などの資格と1年以上の指導経験が条件で、応募は12月10日必着、勤務は来年1月から3月の予定です。"
+  },
+  {
+   "id": "mextnote-20261125",
+   "date": "2026-11-25",
+   "added": "2026-12-03",
+   "theme": "teacher",
+   "kind": "イベント",
+   "source": "文部科学省 日本語教育note",
+   "title": "【12/19 14:00-16:00】第3回「日本語教師を目指す学生のためのキャリアセミナー〜先輩たちのキャリアパスを聞いてみよう」",
+   "url": "https://mext-nihongo-gov.note.jp/n/n5acf20089aad",
+   "summary": "文部科学省の日本語教師養成・研修推進拠点整備事業(関東・甲信越ブロック)として、日本語教師を目指す学生向けのオンラインセミナーが12月19日に開かれます。先輩のキャリアパスを聞く内容で、定員60人、申込は12月14日17時までです。"
   }
  ],
  "source_policy": {
@@ -1051,6 +1073,8 @@
   "www.pref.ibaraki.jp": "ok",
   "dxmagazine.jp": "ok",
   "city.kawaguchi.lg.jp": "ok",
-  "www.city.kawaguchi.lg.jp": "ok"
+  "www.city.kawaguchi.lg.jp": "ok",
+  "www.city.kawasaki.jp": "ok",
+  "www.city.okayama.jp": "ok"
  }
 }
