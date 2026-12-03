@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "articles": [
   {
    "id": "alc-20260323",
@@ -1015,6 +1015,39 @@
    "title": "【12/19 14:00-16:00】第3回「日本語教師を目指す学生のためのキャリアセミナー〜先輩たちのキャリアパスを聞いてみよう」",
    "url": "https://mext-nihongo-gov.note.jp/n/n5acf20089aad",
    "summary": "文部科学省の日本語教師養成・研修推進拠点整備事業(関東・甲信越ブロック)として、日本語教師を目指す学生向けのオンラインセミナーが12月19日に開かれます。先輩のキャリアパスを聞く内容で、定員60人、申込は12月14日17時までです。"
+  },
+  {
+   "id": "ageo-20261202",
+   "date": "2026-12-02",
+   "added": "2026-12-04",
+   "theme": "school",
+   "kind": "自治体",
+   "source": "上尾市教育委員会",
+   "title": "令和9年度日本語指導職員の募集について",
+   "url": "https://www.city.ageo.lg.jp/site/iinkai/381897.html",
+   "summary": "埼玉県上尾市が、市内の小・中学校で日本語が理解できない児童生徒を支援する日本語指導職員を25人程度募集しています。教員免許や外国語能力、日本語指導経験のいずれかが条件で、申込期限は2027年1月6日です。"
+  },
+  {
+   "id": "chiba-20261130",
+   "date": "2026-11-30",
+   "added": "2026-12-04",
+   "theme": "community",
+   "kind": "講座",
+   "source": "千葉県",
+   "title": "地域日本語教育フォーラム「地域日本語教室について考えよう！～その役割と可能性～」",
+   "url": "https://www.pref.chiba.lg.jp/kokusai/press/2026/nihongo-forum-r8.html",
+   "summary": "千葉県が2027年1月14日に幕張で地域日本語教育フォーラムを開き、嶋田和子氏の基調講演と、教室運営や子どもへの日本語支援などテーマ別の情報交換会を行います。定員100名で、応募多数の場合は抽選です。"
+  },
+  {
+   "id": "fukuoka-20261124",
+   "date": "2026-11-24",
+   "added": "2026-12-04",
+   "theme": "community",
+   "kind": "講座",
+   "source": "福岡県",
+   "title": "「福岡県・地域日本語教室セミナー ～日本語教師・学習支援者の役割ってなんだろう～」を開催します",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/nihongo20270227.html",
+   "summary": "福岡県が2027年2月27日にオンラインで地域日本語教室セミナーを開き、地域の教室の役割に関する基調講演や、多文化の子どもたちの教育実践の事例発表を行います。参加無料で、申込は2月5日まで(定員になり次第締切)です。"
   }
  ],
  "source_policy": {
@@ -1075,6 +1108,10 @@
   "city.kawaguchi.lg.jp": "ok",
   "www.city.kawaguchi.lg.jp": "ok",
   "www.city.kawasaki.jp": "ok",
-  "www.city.okayama.jp": "ok"
+  "www.city.okayama.jp": "ok",
+  "www.city.sendai.jp": "ng",
+  "www.pref.chiba.lg.jp": "ok",
+  "www.pref.fukuoka.lg.jp": "ok",
+  "www.city.ageo.lg.jp": "ok"
  }
 }
