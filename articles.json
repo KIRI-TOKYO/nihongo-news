@@ -1249,17 +1249,6 @@
    "title": "【国立市公民館取材第二弾】「来るもの拒まず」で共生目指す「生活のための日本語講座」",
    "url": "https://hit-press.org/news/5028",
    "summary": "東京都の国立市公民館が1990年から続ける「生活のための日本語講座」を、一橋大学の学生新聞が取材しました。試験や入学要件のない講座の運営や、ボランティア団体と連携した個別学習、生活相談の場づくりなどを紹介しています。"
-  },
-  {
-   "id": "edogawa-20261201",
-   "date": "2026-12-01",
-   "added": "2026-12-11",
-   "theme": "community",
-   "kind": "講座",
-   "source": "江戸川区（えどがわボランティアセンター）",
-   "title": "日本語ボランティア入門講座",
-   "url": "https://www.city.edogawa.tokyo.jp/event/260114volunteer.html",
-   "summary": "東京都江戸川区で、日本語ボランティアを始めたい人向けの入門講座が2027年1月14日から2月4日まで毎週木曜に全4回開かれます。受講後に区内で活動できる18歳以上が対象で、定員20人の申込順、12月2日から電話で受け付けています。"
   }
  ],
  "source_policy": {
@@ -1331,6 +1320,6 @@
   "www.pref.shizuoka.jp": "ok",
   "ebetsunopporo.com": "ok",
   "hit-press.org": "ok",
-  "www.city.edogawa.tokyo.jp": "ok"
+  "www.city.edogawa.tokyo.jp": "ng"
  }
 }
