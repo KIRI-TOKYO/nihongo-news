@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "articles": [
   {
    "id": "alc-20260323",
@@ -1450,6 +1450,28 @@
    "title": "【2027年1月30日】やさしい日本語講座【一宮公民館】",
    "url": "https://www.city.okayama.jp/life/0000087747.html",
    "summary": "岡山市の一宮公民館で2027年1月30日午後、外国人住民との交流ワークを含む「やさしい日本語」の講座が開かれる。参加無料・定員20人の先着順で、窓口か電話で申し込む。"
+  },
+  {
+   "id": "stib-20261130",
+   "date": "2026-11-30",
+   "added": "2026-12-22",
+   "theme": "community",
+   "kind": "講座",
+   "source": "さいたま観光国際協会(さいたま市国際交流センター)",
+   "title": "🟣企業向け「やさしい日本語」講座 （市報１２月号２４頁掲載）",
+   "url": "https://stib.jp/international/lecture/7507/",
+   "summary": "さいたま市内で外国人と働く日本人社員や管理職を対象に、職場で伝わる「やさしい日本語」を学ぶ無料講座が2027年1月15日にJACK大宮で開かれる。定員50人の先着順で、申込期限は12月26日。"
+  },
+  {
+   "id": "otarujournal-20261221",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "theme": "teacher",
+   "kind": "地域紙",
+   "source": "小樽ジャーナル(北海道小樽市)",
+   "title": "多文化共生日本語学院おたる校 令和９年４月開校",
+   "url": "https://www.otaru-journal.com/2026/12/post-128776",
+   "summary": "学校法人多文化共生学園が小樽市に日本語学校「多文化共生日本語学院おたる校」を2027年4月に開校する。記事によると文部科学省の日本語教育機関の認定を受けており、定員40人・2年課程のキャリア就職コースを設ける。"
   }
  ],
  "source_policy": {
@@ -1529,6 +1551,8 @@
   "www.daily.co.jp": "ok",
   "www.opief.or.jp": "ok",
   "tredecim.co.jp": "ok",
-  "www.city.osaka.lg.jp": "ok"
+  "www.city.osaka.lg.jp": "ok",
+  "stib.jp": "ok",
+  "www.otaru-journal.com": "ok"
  }
 }
