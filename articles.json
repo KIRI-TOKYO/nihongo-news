@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "articles": [
   {
    "id": "alc-20260323",
@@ -1472,6 +1472,28 @@
    "title": "多文化共生日本語学院おたる校 令和９年４月開校",
    "url": "https://www.otaru-journal.com/2026/12/post-128776",
    "summary": "学校法人多文化共生学園が小樽市に日本語学校「多文化共生日本語学院おたる校」を2027年4月に開校する。記事によると文部科学省の日本語教育機関の認定を受けており、定員40人・2年課程のキャリア就職コースを設ける。"
+  },
+  {
+   "id": "childadvocacy-20261214",
+   "date": "2026-12-14",
+   "added": "2026-12-23",
+   "theme": "school",
+   "kind": "イベント",
+   "source": "NPO法人全国子どもアドボカシー協議会",
+   "title": "【オンラインセミナー】外国ルーツの子ども・若者の声を考える～大阪わかば高等学校の実践から",
+   "url": "https://www.child-advocacy.org/activities/20346",
+   "summary": "外国ルーツの子ども・若者が学校や地域で抱える思いや困難を、大阪わかば高校の教諭の実践から考えるオンラインセミナー。2027年1月31日にZoomで開かれ、申込は1月29日16時まで(参加費あり)。"
+  },
+  {
+   "id": "gamagoricci-20261214",
+   "date": "2026-12-14",
+   "added": "2026-12-23",
+   "theme": "school",
+   "kind": "イベント",
+   "source": "蒲郡商工会議所",
+   "title": "日本語教室支援ボランティア募集のご案内",
+   "url": "https://www.gamagoricci.or.jp/archives/26759",
+   "summary": "愛知県内で外国につながる子どもの日本語学習支援や教室運営を担うボランティアの募集案内。2027年1月24日に刈谷市で催しがあり、企業・団体勤務者と家族が対象で、申込は1月15日まで。"
   }
  ],
  "source_policy": {
@@ -1553,6 +1575,8 @@
   "tredecim.co.jp": "ok",
   "www.city.osaka.lg.jp": "ok",
   "stib.jp": "ok",
-  "www.otaru-journal.com": "ok"
+  "www.otaru-journal.com": "ok",
+  "www.child-advocacy.org": "ok",
+  "www.gamagoricci.or.jp": "ok"
  }
 }
