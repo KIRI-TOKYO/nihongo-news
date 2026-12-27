@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "articles": [
   {
    "id": "alc-20260323",
@@ -1550,6 +1550,17 @@
    "title": "令和８年度栃木県地域日本語教育連携調整会議の開催結果について",
    "url": "https://www.pref.tochigi.lg.jp/c01/houdou/r8nihongokekka.html",
    "summary": "栃木県は12月18日に開いた地域日本語教育連携調整会議の結果を公表した。前年度事業の実施結果と今年度の進捗が報告され、地域日本語教育の体制整備に向けた意見交換が行われた。"
+  },
+  {
+   "id": "ndl-20261223",
+   "date": "2026-12-23",
+   "added": "2026-12-28",
+   "theme": "school",
+   "kind": "イベント",
+   "source": "カレントアウェアネス・ポータル(国立国会図書館)",
+   "title": "【イベント】文字・活字文化推進機構等、読書バリアフリーサポーター養成講座<1Day特別編>外国にルーツのある人への支援入門セミナー(2/14・東京都、2/27・大阪府)",
+   "url": "https://current.ndl.go.jp/car/289094",
+   "summary": "文字・活字文化推進機構と笹川平和財団が、外国にルーツのある人への読書支援の入門セミナーを2027年2月14日に東京、27日に大阪で開きます。外国ルーツの子どもの教育状況と図書館の取り組みなどの講義があり、参加無料・各会場先着60人です。"
   }
  ],
  "source_policy": {
@@ -1633,6 +1644,7 @@
   "stib.jp": "ok",
   "www.otaru-journal.com": "ok",
   "www.child-advocacy.org": "ok",
-  "www.gamagoricci.or.jp": "ok"
+  "www.gamagoricci.or.jp": "ok",
+  "current.ndl.go.jp": "ok"
  }
 }
