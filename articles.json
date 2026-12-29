@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "articles": [
   {
    "id": "alc-20260323",
@@ -1572,6 +1572,17 @@
    "title": "令和8年度第4回埼玉県 多文化共生ボランティア育成研修",
    "url": "https://www.pref.saitama.lg.jp/workinsaitama/company/event/047.html",
    "summary": "埼玉県は2027年1月23日に大宮ソニックシティで多文化共生ボランティア育成研修を開く。「やさしい日本語」で外国人と話すコツや外国ルーツの講師の体験談、ワークを予定しており、申込は事務局で受け付ける。"
+  },
+  {
+   "id": "aioi-city-20261130",
+   "date": "2026-11-30",
+   "added": "2026-12-30",
+   "theme": "community",
+   "kind": "自治体",
+   "source": "兵庫県相生市",
+   "title": "日本語学習支援ボランティアの募集及び養成講座を開催します！",
+   "url": "https://www.city.aioi.lg.jp/soshiki/kikakukoho/nihongo-volunteer.html",
+   "summary": "兵庫県相生市が外国人住民の日本語学習を支えるボランティアを募集し、2027年1月30日と2月27日に初心者向けの無料養成講座と教室見学を行う。申込期限は1月22日で、定員は30名。"
   }
  ],
  "source_policy": {
@@ -1656,6 +1667,7 @@
   "www.otaru-journal.com": "ok",
   "www.child-advocacy.org": "ok",
   "www.gamagoricci.or.jp": "ok",
-  "current.ndl.go.jp": "ok"
+  "current.ndl.go.jp": "ok",
+  "www.city.aioi.lg.jp": "ok"
  }
 }
