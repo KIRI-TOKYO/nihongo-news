@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
   {
    "id": "alc-20260323",
@@ -1583,6 +1583,17 @@
    "title": "日本語学習支援ボランティアの募集及び養成講座を開催します！",
    "url": "https://www.city.aioi.lg.jp/soshiki/kikakukoho/nihongo-volunteer.html",
    "summary": "兵庫県相生市が外国人住民の日本語学習を支えるボランティアを募集し、2027年1月30日と2月27日に初心者向けの無料養成講座と教室見学を行う。申込期限は1月22日で、定員は30名。"
+  },
+  {
+   "id": "kia-20270102",
+   "date": "2027-01-02",
+   "added": "2027-01-02",
+   "theme": "community",
+   "kind": "イベント",
+   "source": "鹿児島県国際交流協会",
+   "title": "地域日本語教育ネットワーク会議",
+   "url": "https://www.kiaweb.or.jp/nihongo/networkkaigi.html",
+   "summary": "2027年1月20日に鹿児島市で、地域の日本語教室の講師や支援者などを対象にした会議が開かれ、県の取組説明や事例発表、講座があります。オンライン参加もでき、申込は1月12日までの先着順です。"
   }
  ],
  "source_policy": {
@@ -1668,6 +1679,7 @@
   "www.child-advocacy.org": "ok",
   "www.gamagoricci.or.jp": "ok",
   "current.ndl.go.jp": "ok",
-  "www.city.aioi.lg.jp": "ok"
+  "www.city.aioi.lg.jp": "ok",
+  "www.kiaweb.or.jp": "ok"
  }
 }
